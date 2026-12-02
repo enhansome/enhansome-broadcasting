@@ -36,11 +36,11 @@ A curated list of amazingly awesome open source resources for broadcasters.
 
 ## Animation, Graphics & Video Playout
 
-* [ffplayout](https://github.com/ffplayout/ffplayout) ⭐ 611 | 🐛 2 | 🌐 Rust | 📅 2026-11-30 - Rust and FFmpeg based playout from folder or playlists.
+* [ffplayout](https://github.com/ffplayout/ffplayout) ⭐ 613 | 🐛 2 | 🌐 Rust | 📅 2026-12-02 - Rust and FFmpeg based playout from folder or playlists.
 * [Sofie - TV Automation](https://github.com/Sofie-Automation/Sofie-TV-automation) ⭐ 442 | 🐛 2 | 📅 2025-12-16 - MOS-driven automation system for news casts, with many libraries for e.g. device control.
-* [SPX - Graphics Controller](https://github.com/TuomoKu/SPX-GC) ⭐ 439 | 🐛 32 | 🌐 JavaScript | 📅 2026-06-16 - Graphics control client for live video productions and live streams.
+* [SPX - Graphics Controller](https://github.com/TuomoKu/SPX-GC) ⭐ 441 | 🐛 32 | 🌐 JavaScript | 📅 2026-06-16 - Graphics control client for live video productions and live streams.
 * [Open Playout Automation](https://github.com/jaskie/PlayoutAutomation) ⭐ 224 | 🐛 15 | 🌐 C# | 📅 2026-04-28 - A CasparCG-based MCR play-out system.
-* [OGraf](https://github.com/ebu/ograf) ⭐ 152 | 🐛 17 | 🌐 JavaScript | 📅 2026-11-26 - Open specification for HTML based Graphics, used in live television and post production workflows.
+* [OGraf](https://github.com/ebu/ograf) ⭐ 152 | 🐛 17 | 🌐 JavaScript | 📅 2026-12-02 - Open specification for HTML based Graphics, used in live television and post production workflows.
 * [Aurena](https://github.com/thaytan/aurena) ⭐ 134 | 🐛 5 | 🌐 C | 📅 2019-10-31 - A network distributed media playback system.
 * [Macadam](https://github.com/Streampunk/macadam) ⭐ 127 | 🐛 15 | 🌐 C++ | 📅 2026-05-22 - Blackmagic Node.js bindings that support HTML/CSS (via [Electron](https://www.electronjs.org/)) and SVG (via [Sevruga](https://github.com/Streampunk/sevruga) ⭐ 5 | 🐛 0 | 🌐 C++ | 📅 2019-02-14) graphics.
 * [Bridge](https://github.com/svt/bridge) ⭐ 90 | 🐛 6 | 🌐 JavaScript | 📅 2026-10-26 - Next generation graphics control software, with extension support.
@@ -90,7 +90,7 @@ A curated list of amazingly awesome open source resources for broadcasters.
 
 ## Control Systems
 
-* [Bitfocus Companion](https://github.com/bitfocus/companion) ⭐ 2,383 | 🐛 294 | 🌐 TypeScript | 📅 2026-11-30 - Enables the Elgato Streamdeck and other controllers to be a shotbox surface for an [increasing amount of broadcast equipment](https://bitfocus.io/connections).
+* [Bitfocus Companion](https://github.com/bitfocus/companion) ⭐ 2,383 | 🐛 294 | 🌐 TypeScript | 📅 2026-12-01 - Enables the Elgato Streamdeck and other controllers to be a shotbox surface for an [increasing amount of broadcast equipment](https://bitfocus.io/connections).
 * [MIDIMonster](https://github.com/cbdevnet/midimonster) ⭐ 610 | 🐛 52 | 🌐 C | 📅 2024-06-24 - Lightweight adapter tool for common show control protocols.
 * [Lawo EmberPlus](https://github.com/Lawo/ember-plus) ⭐ 144 | 🐛 37 | 🌐 C++ | 📅 2025-10-22 - Ember Plus - open protocol for interfacing to / from broadcast control systems.
 * [BUG](https://bbc.github.io/bug/) - Broadcast Universal Gateway - Control a wide range of broadcast and network equipment from your browser.
@@ -128,7 +128,7 @@ A curated list of amazingly awesome open source resources for broadcasters.
 
 *Audio/Video over IP & Streaming*
 
-* [EBU LIST](https://github.com/ebu/pi-list) ⭐ 134 | 🐛 11 | 🌐 C++ | 📅 2026-10-16 - Live IP Software Toolkit to assist EBU members in the implementation of IP based facilities.
+* [EBU LIST](https://github.com/ebu/pi-list) ⭐ 134 | 🐛 12 | 🌐 C++ | 📅 2026-12-02 - Live IP Software Toolkit to assist EBU members in the implementation of IP based facilities.
 * [VideoIPath-Automation-Tool](https://github.com/SWR-MoIP/VideoIPath-Automation-Tool) ⭐ 16 | 🐛 5 | 🌐 Python | 📅 2026-11-26 - A Python package for automating VideoIPath configuration workflows.
 * [IRIS Broadcast](https://github.com/IrisBroadcast/irisbroadcast.github.io/) ⭐ 10 | 🐛 1 | 📅 2021-03-08 - A project founded in Sweden to publish Open Source software for professional radio broadcasts.
 * [butt](https://danielnoethen.de/) - broadcast using this tool (butt) is an easy to use, multi OS streaming tool. It supports SHOUTcast and Icecast.
@@ -143,8 +143,8 @@ A curated list of amazingly awesome open source resources for broadcasters.
 
 ## Media Players
 
-* [Kodi](https://github.com/xbmc/xbmc) ⭐ 21,584 | 🐛 671 | 🌐 C++ | 📅 2026-12-01 - A software media player and entertainment hub for digital media.
-* [rx-player](https://github.com/canalplus/rx-player) ⭐ 936 | 🐛 78 | 🌐 TypeScript | 📅 2026-11-30 - HTML5/Javascript video player that supports MPEG-DASH and SmoothStreaming.
+* [Kodi](https://github.com/xbmc/xbmc) ⭐ 21,585 | 🐛 647 | 🌐 C++ | 📅 2026-12-02 - A software media player and entertainment hub for digital media.
+* [rx-player](https://github.com/canalplus/rx-player) ⭐ 936 | 🐛 78 | 🌐 TypeScript | 📅 2026-12-02 - HTML5/Javascript video player that supports MPEG-DASH and SmoothStreaming.
 * [Dash.js](https://github.com/ebu/dash.js) ⭐ 11 | 🐛 1 | 🌐 JavaScript | 📅 2016-01-08 - A reference client implementation for the playback of MPEG DASH via Javascript and compliant browsers.
 * [Media4DPlayer](https://github.com/ebu/media4Dplayer) ⭐ 4 | 🐛 1 | 🌐 JavaScript | 📅 2016-11-03 - HTML5 player focused on accessibility.
 * [GPAC](https://gpac.io/) - Multimedia player, packager and tools.
@@ -157,28 +157,28 @@ A curated list of amazingly awesome open source resources for broadcasters.
 
 ## Metadata
 
-* [libklvanc](https://github.com/stoth68000/libklvanc) ⭐ 72 | 🐛 1 | 🌐 C | 📅 2026-11-30 - C library for ancillary data extraction from SDI and SMPTE ST 2110-40 (CEA-708, AFD, SCTE-104, etc.).
+* [libklvanc](https://github.com/stoth68000/libklvanc) ⭐ 73 | 🐛 1 | 🌐 C | 📅 2026-11-30 - C library for ancillary data extraction from SDI and SMPTE ST 2110-40 (CEA-708, AFD, SCTE-104, etc.).
 * [BMXlib](https://github.com/ebu/bmx) ⭐ 54 | 🐛 20 | 🌐 C++ | 📅 2026-11-25 - Library and utilities to read and write broadcasting media files. Primarily supports the MXF file format.
 * [libadm](https://github.com/ebu/libadm) ⭐ 51 | 🐛 44 | 🌐 C++ | 📅 2026-08-07 - Audio Definition Model (ITU-R BS.2076) handling C++11 library.
 * [EBUCore](https://github.com/ebu/ebucore) ⭐ 27 | 🐛 3 | 📅 2026-08-18 - The Github for maintenance of the [EBUCore schema](https://tech.ebu.ch/docs/tech/tech3293.pdf).
 * [MAJ API](https://github.com/AMWA-TV/maj) ⭐ 22 | 🐛 14 | 🌐 HTML | 📅 2022-07-25 - Pure Java library for reading and writing MXF and AAF files.
-* [SDPoker](https://github.com/AMWA-TV/sdpoker) ⭐ 22 | 🐛 4 | 🌐 JavaScript | 📅 2026-12-01 - CLI tool and library for testing SMPTE ST2110 SDP files.
+* [SDPoker](https://github.com/AMWA-TV/sdpoker) ⭐ 22 | 🐛 5 | 🌐 JavaScript | 📅 2026-12-01 - CLI tool and library for testing SMPTE ST2110 SDP files.
 * [TV-Anytime](https://github.com/ebu/tvanytime) ⭐ 16 | 🐛 3 | 📅 2020-08-29 - The TV-Anytime schema github maintenance page.
 * [jebu-core](https://github.com/mikrosimage/jebu-core) ⭐ 3 | 🐛 1 | 🌐 Java | 📅 2018-06-13 - Java port of [EBU Tech 3293](https://tech.ebu.ch/publications/tech3293) EBU Core metadata, including the [Audio Definition Model](https://tech.ebu.ch/publications/tech3364).
 
 ## Monitoring & Quality Control
 
-* [VMAF](https://github.com/Netflix/vmaf) ⭐ 5,670 | 🐛 194 | 🌐 C | 📅 2026-11-30 - Perceptual video quality assessment based on multi-method fusion.
+* [VMAF](https://github.com/Netflix/vmaf) ⭐ 5,670 | 🐛 201 | 🌐 C | 📅 2026-12-01 - Perceptual video quality assessment based on multi-method fusion.
 * [QCTools](https://github.com/bavc/qctools) ⭐ 390 | 🐛 81 | 🌐 C++ | 📅 2026-11-24 - Quality Control tools for video preservation to analyse digitized video files.
-* [Photon](https://github.com/Netflix/photon) ⭐ 259 | 🐛 35 | 🌐 Java | 📅 2026-11-20 - Implementation of the SMPTE Interoperable Master Format (IMF) standard.
+* [Photon](https://github.com/Netflix/photon) ⭐ 259 | 🐛 36 | 🌐 Java | 📅 2026-11-20 - Implementation of the SMPTE Interoperable Master Format (IMF) standard.
 * [Pi Audio Monitor](https://github.com/martim01/pam) ⭐ 187 | 🐛 22 | 🌐 C++ | 📅 2026-11-03 - Audio Monitoring for Raspberry Pi, supports S/PDIF, AES3, AES67, Livewire and Ravenna.
 * [LTC-tools](https://github.com/x42/ltc-tools) ⭐ 96 | 🐛 7 | 🌐 C | 📅 2026-06-08 - A collection of tools to handle Linear Timecode (LTC) and convert to MIDI Timecode (MTC).
 * [BeaqleJS](https://github.com/HSU-ANT/beaqlejs) ⭐ 95 | 🐛 10 | 🌐 JavaScript | 📅 2019-03-09 - A framework to create browser based listening tests for subjective audio quality assessment.
 * [Rotter](https://github.com/njh/rotter) ⭐ 56 | 🐛 13 | 🌐 C | 📅 2021-07-29 - Recording of Transmissions / Audio Logger for JACK.
-* [MXF Inspect](https://github.com/Myriadbits/MXFInspect) ⭐ 53 | 🐛 3 | 🌐 C# | 📅 2026-02-11 - A Windows tool to display the internal structure of an MXF (Material eXchange Format) file.
-* [Jack Meter](https://github.com/njh/jackmeter) ⭐ 46 | 🐛 3 | 🌐 C | 📅 2026-11-29 - Text console based DPM (Digital Peak Meter) for JACK.
+* [MXF Inspect](https://github.com/Myriadbits/MXFInspect) ⭐ 53 | 🐛 4 | 🌐 C# | 📅 2026-02-11 - A Windows tool to display the internal structure of an MXF (Material eXchange Format) file.
+* [Jack Meter](https://github.com/njh/jackmeter) ⭐ 47 | 🐛 3 | 🌐 C | 📅 2026-11-29 - Text console based DPM (Digital Peak Meter) for JACK.
 * [silan](https://github.com/x42/silan) ⭐ 39 | 🐛 7 | 🌐 C | 📅 2018-05-13 -  Audiofile silence analyzer.
-* [SilentJack](https://github.com/njh/silentjack) ⭐ 25 | 🐛 5 | 🌐 C | 📅 2026-06-20 - Dead-air / Silence detector for JACK.
+* [SilentJack](https://github.com/njh/silentjack) ⭐ 26 | 🐛 5 | 🌐 C | 📅 2026-06-20 - Dead-air / Silence detector for JACK.
 * [Wisual](https://github.com/MarcAntoine-Arnaud/wisual) ⭐ 24 | 🐛 4 | 🌐 CSS | 📅 2015-06-01 - A web service for Visual Quality Assessment, which supports PSNR, SSIM, VQM, etc.
 * [a\_Multiview](https://github.com/Bencosterton/a_MultiView) ⭐ 12 | 🐛 0 | 🌐 JavaScript | 📅 2025-04-22 - A web based multiview for HLS and Youtube links.
 * [StreamPilot](https://github.com/AlexandreLicinio/streampilot) ⭐ 12 | 🐛 2 | 🌐 Python | 📅 2026-09-25 - Real-time supervision and geolocation of mobile video transmitters (Haivision SST/StreamHub). GPS tracking, link metrics, Slack notifications and session reporting.
@@ -189,10 +189,10 @@ A curated list of amazingly awesome open source resources for broadcasters.
 
 ## Multimedia content processing
 
-* [OBS-Studio](https://github.com/obsproject/obs-studio) ⭐ 80,358 | 🐛 1,216 | 🌐 C | 📅 2026-11-29 - Software for live streaming and screen recording.
-* [Flowblade](https://github.com/jliljebl/flowblade) ⭐ 3,112 | 🐛 61 | 🌐 Python | 📅 2026-11-30 - A multitrack non-linear video editor.
-* [Bento4](https://github.com/axiomatic-systems/Bento4) ⭐ 2,531 | 🐛 631 | 🌐 C++ | 📅 2026-11-22 - Full-featured MP4 format and MPEG DASH C++ class library and tools.
-* [MP4Box.js](https://github.com/gpac/mp4box.js) ⭐ 2,486 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-24 - JavaScript library to process MP4 files in the browser (and in NodeJS).
+* [OBS-Studio](https://github.com/obsproject/obs-studio) ⭐ 80,437 | 🐛 1,225 | 🌐 C | 📅 2026-11-29 - Software for live streaming and screen recording.
+* [Flowblade](https://github.com/jliljebl/flowblade) ⭐ 3,112 | 🐛 61 | 🌐 Python | 📅 2026-12-01 - A multitrack non-linear video editor.
+* [Bento4](https://github.com/axiomatic-systems/Bento4) ⭐ 2,533 | 🐛 633 | 🌐 C++ | 📅 2026-11-22 - Full-featured MP4 format and MPEG DASH C++ class library and tools.
+* [MP4Box.js](https://github.com/gpac/mp4box.js) ⭐ 2,487 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-24 - JavaScript library to process MP4 files in the browser (and in NodeJS).
 * [VideoContext](https://github.com/bbc/videocontext) ⭐ 1,354 | 🐛 42 | 🌐 JavaScript | 📅 2026-10-16 - Experimental HTML5/WebGL library for creating interactive and responsive web videos.
 * [LibAV](https://github.com/libav/libav) ⭐ 1,156 | 🐛 9 | 🌐 C | 📅 2021-05-22 - Open source audio and video processing tools.
 * [Brave](https://github.com/bbc/brave) ⭐ 694 | 🐛 25 | 🌐 Python | 📅 2023-09-01 - Basic Real-time AV Editor - lets you preview, mix, and route live audio and video streams on the cloud.
@@ -205,7 +205,7 @@ A curated list of amazingly awesome open source resources for broadcasters.
 * [TuttleOFX](https://github.com/tuttleofx/TuttleOFX) ⭐ 195 | 🐛 112 | 🌐 C++ | 📅 2020-08-13 - An open source image processing framework based on OpenFX plugin standard.
 * [AvTranscoder](https://github.com/avTranscoder/avTranscoder) ⭐ 166 | 🐛 26 | 🌐 C++ | 📅 2023-09-22 - FFmpeg/LibAV-based high-level API to re-wrap or transcode media, with bindings for Java and Python.
 * [rtmp](https://github.com/c-bata/rtmp) ⚠️ Archived - Server implementation of Adobe's RTMP 1.0 protocol in Go.
-* [Codem-isoboxer](https://github.com/Dash-Industry-Forum/codem-isoboxer) ⭐ 121 | 🐛 5 | 🌐 JavaScript | 📅 2024-09-30 A small browser-based MPEG-4 (ISOBMFF) parser.
+* [Codem-isoboxer](https://github.com/Dash-Industry-Forum/codem-isoboxer) ⭐ 121 | 🐛 6 | 🌐 JavaScript | 📅 2024-09-30 A small browser-based MPEG-4 (ISOBMFF) parser.
 * [EBU ADM Renderer](https://github.com/ebu/ebu_adm_renderer) ⭐ 105 | 🐛 17 | 🌐 Python | 📅 2026-02-11 - Reference implementation of the EBU ADM Renderer ([EBU Tech 3388](https://tech.ebu.ch/publications/tech3388))
 * [rgain3](https://github.com/chaudum/rgain3) ⭐ 58 | 🐛 14 | 🌐 Python | 📅 2026-08-16 - Tools and Python3 library to read, write and calculate Replay Gain - fork of the original by Felix Krull.
 * [Dynamorse](https://github.com/Streampunk/node-red-contrib-dynamorse-core) ⭐ 48 | 🐛 2 | 🌐 JavaScript | 📅 2018-12-06 - IT swiss army knife - a Node-RED media pipeline builder, adding professional media processing nodes.
@@ -224,7 +224,7 @@ A curated list of amazingly awesome open source resources for broadcasters.
 
 ## Network & Storage Testing
 
-* [Fio](https://github.com/axboe/fio) ⭐ 6,441 | 🐛 249 | 🌐 C | 📅 2026-11-30 - Flexible I/O Tester
+* [Fio](https://github.com/axboe/fio) ⭐ 6,443 | 🐛 248 | 🌐 C | 📅 2026-12-02 - Flexible I/O Tester
 * [SMPTE 2110-20 Analyzer](https://github.com/ebu/smpte2110-analyzer) ⭐ 93 | 🐛 3 | 🌐 Python | 📅 2020-05-01 - Analyzer to inspect network packets generated in accordance with SMPTE ST 2110.
 * [Examples of SMPTE ST 2110 pcap files](https://github.com/NEOAdvancedTechnology/ST2110_pcap_zoo) ⭐ 26 | 🐛 2 | 📅 2022-08-17
 * [Wireshark dissectors for Video Routers](https://github.com/roddypratt/router_dissectors) ⭐ 19 | 🐛 2 | 🌐 Lua | 📅 2026-11-09 - Analyzers for various video router/matrix protocols.
@@ -236,19 +236,19 @@ A curated list of amazingly awesome open source resources for broadcasters.
 
 The [Networked Media Open Specifications](https://specs.amwa.tv/nmos/) are themselves open source.
 
-* [nmos-cpp](https://github.com/sony/nmos-cpp) ⭐ 205 | 🐛 75 | 🌐 C++ | 📅 2026-11-30 - An implementation of the AMWA Networked Media Open Specifications in C++, including an NMOS Registry and a toolkit and example of building an NMOS Node.
+* [nmos-cpp](https://github.com/sony/nmos-cpp) ⭐ 205 | 🐛 74 | 🌐 C++ | 📅 2026-12-02 - An implementation of the AMWA Networked Media Open Specifications in C++, including an NMOS Registry and a toolkit and example of building an NMOS Node.
 * [Easy-NMOS](https://github.com/rhastie/easy-nmos) ⭐ 94 | 🐛 10 | 🌐 Lua | 📅 2026-10-13 - A starter kit that allows the user to launch a simple NMOS setup with minimal installation steps, composed of three Docker containers: an NMOS Registry, a virtual NMOS Node, and the AMWA NMOS Testing Tool.
-* [nmos-js](https://github.com/sony/nmos-js) ⭐ 60 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-26 - A simple browser-based NMOS Client/Controller with an IS-04 Registry browser and IS-05 Connection Management.
+* [nmos-js](https://github.com/sony/nmos-js) ⭐ 60 | 🐛 11 | 🌐 JavaScript | 📅 2026-12-02 - A simple browser-based NMOS Client/Controller with an IS-04 Registry browser and IS-05 Connection Management.
 * [NVIDIA NMOS Library](https://github.com/NVIDIA/nvnmos) ⭐ 27 | 🐛 8 | 🌐 Rust | 📅 2026-12-01 (NvNmos) - A simple-to-use C/C++ library for adding an NMOS Node to your application, with support for IS-04, IS-05, BCP-002-01, BCP-002-02, BCP-004-01, etc.
 * [BBC NMOS Joint Reference Implementation](https://github.com/bbc/nmos-joint-ri) ⭐ 14 | 🐛 1 | 🌐 Python | 📅 2019-11-22 - A Vagrant provisioning to build 4 virtual machines, an IS-04/IS-05 Node, IS-04 Registry, BCP-003-02 Authorisation Server, and the NMOS Testing Tool.
 * [nmos-device-control-mock](https://github.com/AMWA-TV/nmos-device-control-mock) ⭐ 12 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30 - A mock device implementation of the NMOS Control & Monitoring suite (IS-12, BCP-008-01, BCP-008-02), written in Typescript and running on the NodeJS stack.
-* [DELTACAST IP Virtual Card NMOS samples](https://github.com/deltacasttv/nmos-ipvc-samples) ⭐ 6 | 🐛 1 | 🌐 C++ | 📅 2024-10-02 - A demonstration of the integration of several NMOS standards with the DELTACAST IP Virtual Card through [nmos-cpp](https://github.com/sony/nmos-cpp) ⭐ 205 | 🐛 75 | 🌐 C++ | 📅 2026-11-30.
+* [DELTACAST IP Virtual Card NMOS samples](https://github.com/deltacasttv/nmos-ipvc-samples) ⭐ 6 | 🐛 1 | 🌐 C++ | 📅 2024-10-02 - A demonstration of the integration of several NMOS standards with the DELTACAST IP Virtual Card through [nmos-cpp](https://github.com/sony/nmos-cpp) ⭐ 205 | 🐛 74 | 🌐 C++ | 📅 2026-12-02.
 * [AMWA NMOS Testing Tool](https://specs.amwa.tv/nmos-testing/) - Automated test suites for the AMWA NMOS family of specifications, as used in the [JT-NM Tested](https://www.jt-nm.org/jt-nm-tested) programme
 * [NVIDIA NMOS Docker](https://hub.docker.com/r/rhastie/nmos-cpp) - Docker container with Registry and Controller, IS-04/05/08/07/09, BCP-003-01
 
 ## Podcasting
 
-* [AntennaPod](https://github.com/AntennaPod/AntennaPod) ⭐ 8,393 | 🐛 394 | 🌐 Java | 📅 2026-12-01 - A podcast manager for Android ([antennapod.org](https://antennapod.org/)).
+* [AntennaPod](https://github.com/AntennaPod/AntennaPod) ⭐ 8,406 | 🐛 394 | 🌐 Java | 📅 2026-12-01 - A podcast manager for Android ([antennapod.org](https://antennapod.org/)).
 * [Castopod](https://github.com/ad-aures/castopod) ⭐ 883 | 🐛 0 | 🌐 PHP | 📅 2026-11-19 - Podcast Hosting and Broadcasting ([castopod.org](https://castopod.org/)).
 * [Anytime Podcast Player](https://github.com/amugofjava/anytime_podcast_player) ⭐ 628 | 🐛 37 | 🌐 Dart | 📅 2026-04-22 - Free and easy to use podcast player for Android and iOS ([anytimeplayer.app](https://anytimeplayer.app/)).
 * [Podlove Publisher](https://github.com/podlove/podlove-publisher) ⭐ 310 | 🐛 193 | 🌐 PHP | 📅 2026-11-17 - Podcast Publisher for WordPress.
@@ -258,8 +258,8 @@ The [Networked Media Open Specifications](https://specs.amwa.tv/nmos/) are thems
 
 ## Radio Production
 
-* [AzuraCast](https://github.com/AzuraCast/AzuraCast) ⭐ 4,126 | 🐛 48 | 🌐 PHP | 📅 2026-11-30 - A self-hosted web radio management suite.
-* [Liquidsoap](https://github.com/savonet/liquidsoap) ⭐ 1,765 | 🐛 29 | 🌐 OCaml | 📅 2026-11-30 - A Swiss army knife for multimedia streaming ([documentation](https://www.liquidsoap.info/doc.html)).
+* [AzuraCast](https://github.com/AzuraCast/AzuraCast) ⭐ 4,126 | 🐛 46 | 🌐 PHP | 📅 2026-12-01 - A self-hosted web radio management suite.
+* [Liquidsoap](https://github.com/savonet/liquidsoap) ⭐ 1,765 | 🐛 29 | 🌐 OCaml | 📅 2026-12-02 - A Swiss army knife for multimedia streaming ([documentation](https://www.liquidsoap.info/doc.html)).
 * [Airtime](https://github.com/sourcefabric/airtime) ⭐ 630 | 🐛 7 | 🌐 PHP | 📅 2021-07-14 - Radio management application for remote broadcast automation (via web-based schedule).
 * [Rivendell](https://github.com/ElvishArtisan/rivendell) ⭐ 253 | 🐛 254 | 🌐 C++ | 📅 2026-08-26 - Complete radio broadcast automation solution, translated to many languages and used worldwide.
 * [RAAR](https://github.com/radiorabe/raar) ⭐ 20 | 🐛 1 | 🌐 Ruby | 📅 2026-12-01 - A ruby application to manage and browse an audio archive.
@@ -270,12 +270,12 @@ The [Networked Media Open Specifications](https://specs.amwa.tv/nmos/) are thems
 
 ## Rundown Automation
 
-* [OnTime](https://github.com/cpvalente/ontime) ⭐ 985 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-30 - Web based time keeping system for live events with a broadcast clock view.
+* [OnTime](https://github.com/cpvalente/ontime) ⭐ 986 | 🐛 31 | 🌐 TypeScript | 📅 2026-12-02 - Web based time keeping system for live events with a broadcast clock view.
 * [SuperConductor](https://github.com/SuperFlyTV/SuperConductor) ⭐ 358 | 🐛 78 | 🌐 TypeScript | 📅 2026-06-02 - Rundown/playout controller for CasparCG Server, BMD ATEM, OBS Studio, vMix, OSC-compatible devices, HTTP (REST)-compatible devices among others.
 
 ## SCTE-35 & SCTE-104
 
-* [threefive](https://github.com/superkabuki/threefive_is_scte35) ⭐ 24 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - SCTE-35 Parser and Encoder for MPEGTS.
+* [threefive](https://github.com/superkabuki/threefive_is_scte35) ⭐ 25 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - SCTE-35 Parser and Encoder for MPEGTS.
 * [x9k3](https://github.com/superkabuki/x9k3) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2026-11-23 - Adaptive Bit Rate HLS Segmenter and SCTE-35 Injector.
 * [wireshark-scte](https://github.com/m1tk4/wireshark-scte) ⭐ 4 | 🐛 0 | 🌐 Lua | 📅 2026-10-07 - SCTE-104 protocol dissector for Wireshark.
 
@@ -289,8 +289,8 @@ The [Networked Media Open Specifications](https://specs.amwa.tv/nmos/) are thems
 
 ## Streaming
 
-* [PeerTube](https://github.com/Chocobozzz/PeerTube) ⭐ 15,440 | 🐛 665 | 🌐 TypeScript | 📅 2026-11-30 - ActivityPub-federated video streaming platform using P2P directly in your web browser. (<https://joinpeertube.org/>)
-* [Owncast](https://github.com/owncast/owncast) ⭐ 11,711 | 🐛 188 | 🌐 Go | 📅 2026-11-30 - Selfhosted video streaming platform (<https://owncast.online/>)
+* [PeerTube](https://github.com/Chocobozzz/PeerTube) ⭐ 15,443 | 🐛 665 | 🌐 TypeScript | 📅 2026-12-02 - ActivityPub-federated video streaming platform using P2P directly in your web browser. (<https://joinpeertube.org/>)
+* [Owncast](https://github.com/owncast/owncast) ⭐ 11,719 | 🐛 188 | 🌐 Go | 📅 2026-11-30 - Selfhosted video streaming platform (<https://owncast.online/>)
 
 ## Subtitling
 
@@ -341,4 +341,4 @@ Please see [CONTRIBUTING](https://github.com/ebu/awesome-broadcasting/blob/maste
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
